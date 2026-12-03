@@ -681,7 +681,30 @@
     "sessionHandouts": "Session Handouts",
     "download": "Download",
     "resources": "Resources/Links",
-    "view": "View"
+    "view": "View",
+    "noResources": "No resources yet",
+    "viewMore": "View More",
+    "viewLess": "View Less",
+    "kindVideo": "Video",
+    "kindAudio": "Audio",
+    "kindPdf": "PDF",
+    "kindDocument": "Document",
+    "kindHtml": "HTML",
+    "kindLink": "Link",
+    "kindYoutube": "YouTube",
+    "kindLive": "Live",
+    "kindResource": "Resource"
+  },
+  "playerofflinesession": {
+    "selectResource": "Select a resource to view",
+    "selectResourceHint": "Pick any item on the right — video, audio, PDF, HTML, a link or a live interaction — and it plays here.",
+    "liveInteractionPlaceholder": "Live interaction will open here",
+    "cantPlay": "This resource can’t be played here",
+    "openInNewTab": "Open in new tab",
+    "openLink": "Open link",
+    "download": "Download",
+    "sessionUnavailable": "This session isn’t available",
+    "file": "File"
   },
   "attendancecard": {
     "attendanceStatus": "Attendance status",
