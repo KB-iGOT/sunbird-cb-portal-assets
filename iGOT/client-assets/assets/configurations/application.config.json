@@ -212,8 +212,16 @@
       "sitePath": "mnre-portal.igotkarmayogi.gov.in",
       "karmayogiBharatLink": "https://mnre.igotkarmayogi.gov.in"
     },
+    "mybharat-portal": {
+      "logo": "https://portal.igotkarmayogi.gov.in/content-store/orgStore/01434292177988812812415/1796369274860_my_bharat_logo.svg",
+      "redirectPath": "/page/home",
+      "cdnContentHost": "https://mybharat-portal.igotkarmayogi.gov.in",
+        "azureHost": "https://mybharat-portal.igotkarmayogi.gov.in",
+      "sitePath": "mybharat-portal.igotkarmayogi.gov.in",
+      "karmayogiBharatLink": "https://mybharat.igotkarmayogi.gov.in"
+    },
     "ssm-portal": {
-      "logo": "https://portal.igotkarmayogi.gov.in/content-store/orgStore/01463386321112268815211/1794466988220_All_3.svg",
+      "logo": "https://portal.igotkarmayogi.gov.in/content-store/orgStore/01437330417898291264717/1793854939755_LOGO_2.svg",
       "redirectPath": "/page/home",
       "cdnContentHost": "https://ssm-portal.igotkarmayogi.gov.in",
         "azureHost": "https://ssm-portal.igotkarmayogi.gov.in",
