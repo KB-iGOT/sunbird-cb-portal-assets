@@ -722,11 +722,12 @@
     "answerPickMany": "Choose all that apply",
     "answerTextPlaceholder": "Type your answer",
     "answerCharCount": "{n}/{max}",
-    "answerWordPlaceholder": "Type a word and press Enter",
+    "answerWordPlaceholder": "Type one word",
+    "answerWordNoSpaces": "Enter only one word, without spaces",
     "answerAddWord": "Add",
     "answerRemoveWord": "Remove {word}",
     "answerWordsHint": "Up to {n} words, {max} characters each",
-    "answerWordHintOne": "One word, up to {max} characters",
+    "answerWordHintOne": "One word, no spaces, up to {max} characters",
     "answerSubmit": "Submit response",
     "answerSending": "Sending…",
     "answerYours": "Your answer",
@@ -762,6 +763,9 @@
     "learnerPaused": "Connection to the coordinator was lost. They'll be back shortly.",
     "learnerEndedTitle": "Session complete!",
     "learnerEndedBody": "Thank you for taking part. Your responses have been shared with the facilitator.",
+    "learnerSessionOverTitle": "Session over",
+    "learnerSessionOverBody": "This offline session has ended, so its live interaction is closed.",
+    "learnerUpcomingBody": "You can join on the day of the session.",
     "learnerReconnecting": "Trying to reconnect…",
     "learnerLostTitle": "Connection lost",
     "learnerLostBody": "We couldn't reconnect you to the session. Check your internet, then rejoin to continue.",
@@ -829,7 +833,7 @@
     "sessionAttendance": "Session attendance",
     "unmarked": "Unmarked",
     "marked": "Marked",
-    "afterBatchStarts": "After the batch starts, you will be able to mark the attendace through mobile."
+    "afterBatchStarts": "After the batch starts, you will be able to mark the attendance through mobile."
   },
   "attendancehelper": {
     "title": "Follow these 4 simple steps to successfully mark your attendance.",
