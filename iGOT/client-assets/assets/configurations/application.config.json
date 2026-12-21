@@ -888,12 +888,12 @@
     "en": "/assets/common/user-manual/video-guide.mp4"
   },
   "portalUrls": {
-    "igot": "https://portal.igotkarmayogi.gov.in/",
-    "spv": "https://spv.igotkarmayogi.gov.in/",
-    "mdo": "https://mdo.igotkarmayogi.gov.in/",
-    "cbc": "https://cbc.igotkarmayogi.gov.in/",
-    "cbp": "https://cbp.igotkarmayogi.gov.in/",
-    "frac": "https://frac-dictionary.igotkarmayogi.gov.in/"
+    "igot": "https://experience.igotkarmayogi.gov.in/",
+    "spv": "https://spv.experience.igotkarmayogi.gov.in/",
+    "mdo": "https://mdo.experience.igotkarmayogi.gov.in/",
+    "cbc": "https://cbc.experience.igotkarmayogi.gov.in/",
+    "cbp": "https://cbp.experience.igotkarmayogi.gov.in/",
+    "frac": "https://frac-dictionary.experience.igotkarmayogi.gov.in/"
   },
   "websitelanguages": [
     {
