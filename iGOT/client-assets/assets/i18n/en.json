@@ -754,6 +754,8 @@
     "learnerRecordedTitle": "Response recorded",
     "learnerRecordedBody": "Waiting for the coordinator…",
     "learnerResultsTitle": "Results",
+    "learnerRevealPending": "Waiting for the coordinator to reveal the answer…",
+    "learnerResultsPending": "Waiting for the coordinator to reveal the results…",
     "learnerRevealedTitle": "Answer revealed",
     "learnerTimesUpTitle": "Time's up for Question {n}",
     "learnerTimesUp": "Time's up",
