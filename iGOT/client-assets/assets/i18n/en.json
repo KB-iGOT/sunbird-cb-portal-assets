@@ -692,7 +692,7 @@
     "kindHtml": "HTML",
     "kindLink": "Link",
     "kindYoutube": "YouTube",
-    "kindLive": "Live",
+    "kindLive": "Live Interaction",
     "kindResource": "Resource",
     "today": "Today"
   },
@@ -787,7 +787,7 @@
     "learnerMinimize": "Minimize",
     "learnerFullscreen": "Full screen",
     "learnerExitFullscreen": "Exit full screen",
-    "learnerMinimized": "This live interaction is playing in the mini player.",
+    "learnerMinimized": "The live interaction is currently minimized. Click 'Restore' to return to the full-screen view and continue.",
     "learnerRestore": "Restore",
     "learnerWaitingStartTitle": "Waiting for the session to start",
     "learnerWaitingStartBody": "Your program coordinator will start the session shortly. The first question will appear here automatically — please keep this screen open.",
