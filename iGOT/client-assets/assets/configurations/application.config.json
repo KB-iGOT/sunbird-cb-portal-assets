@@ -220,6 +220,14 @@
       "sitePath": "mybharat-portal.igotkarmayogi.gov.in",
       "karmayogiBharatLink": "https://mybharat.igotkarmayogi.gov.in"
     },
+    "aiskilling-portal": {
+      "logo": "https://portal.igotkarmayogi.gov.in/content-store/orgStore/0133783095823810560/1798620726670_Frame_48100937_1.svg",
+      "redirectPath": "/page/home",
+      "cdnContentHost": "https://aiskilling-portal.igotkarmayogi.gov.in",
+        "azureHost": "https://aiskilling-portal.igotkarmayogi.gov.in",
+      "sitePath": "aiskilling-portal.igotkarmayogi.gov.in",
+      "karmayogiBharatLink": "https://aiskilling.igotkarmayogi.gov.in"
+    },
     "ssm-portal": {
       "logo": "https://portal.igotkarmayogi.gov.in/content-store/orgStore/01437330417898291264717/1793854939755_LOGO_2.svg",
       "redirectPath": "/page/home",
